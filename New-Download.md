@@ -1,9 +1,3 @@
-**My Podcasts** allows you to download and store audio files from YouTube, with the option to listen to them using third-party apps via **RSS feeds**.
-
----
-
-## New Download
-
 To download a new audio file:
 
 1. Enter a valid URL on the homepage.
