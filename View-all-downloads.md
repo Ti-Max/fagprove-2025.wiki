@@ -1,8 +1,3 @@
-
----
-
-## 📂 View Your Downloads
-
 To see all downloaded files:
 
 * Click on **All Files** in the navigation bar.
