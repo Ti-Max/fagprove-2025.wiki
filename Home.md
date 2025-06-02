@@ -13,54 +13,11 @@ To download a new audio file:
    https://www.youtube.com/watch?v=jNQXAC9IVRw
    ```
 
-   ![Home Page URL Input](picture)
+   ![image](https://github.com/user-attachments/assets/8a61251d-f01e-4f16-80e4-1a6e448d97d3)
 
 2. Click on the **search** button and wait — this might take a little time.
-
-   ![Search in Progress](picture)
+![image](https://github.com/user-attachments/assets/2e5aff54-23c7-4ad6-8eeb-2cb1ea939822)
 
 3. Once it's done, you'll be able to download the file as an `.mp3`.
-
-4. You can also add it to a **category**, which automatically includes it in the corresponding RSS feed. (See [[RSS Feed](https://chatgpt.com/c/683c9dfb-6088-8005-b2d9-d686a94bde3f#rss-feed)](#rss-feed) section.)
-
-   ![Download Complete](picture)
-
----
-
-## 📂 View Your Downloads
-
-To see all downloaded files:
-
-* Click on **All Files** in the navigation bar.
-* You can **filter** files by category using the dropdown on the right.
-
-  ![All Files View](picture)
-
-Using **quick actions**, you can:
-
-* Download a file
-* Delete a file
-* Save a file to a category
-
-  ![Quick Actions](picture)
-
----
-
-## 🔗 RSS Feed
-
-**RSS Feeds** are useful for listening to downloaded audio files in your favorite podcast or audio app.
-
-To get the RSS feed link:
-
-1. Go to the **All Files** page.
-2. Select a **category** (or create one using the quick actions on any file).
-3. Click on **Open RSS Feed**.
-4. Copy the link to the opened XML file.
-5. Insert it into your favorite podcast app (e.g., RSS Reader).
-
-   ![RSS Feed Example](picture)
-
-🎉 Congratulations!
-Now, every time you download a new audio file into the selected category, your podcast app will automatically update, and you'll be able to listen to it there.
-
----
+4. You can also add it to a **category**, which automatically includes it in the corresponding RSS feed. (See [RSS Feed](#rss-feed) section.)
+![image](https://github.com/user-attachments/assets/892e8a5d-d79c-42ca-bb0a-9ace05dd4b59)
