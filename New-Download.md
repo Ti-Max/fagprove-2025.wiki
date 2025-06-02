@@ -13,6 +13,6 @@ To download a new audio file:
 ![image](https://github.com/user-attachments/assets/2e5aff54-23c7-4ad6-8eeb-2cb1ea939822)
 
 3. Once it's done, you'll be able to download the file as an `.mp3`.
-4. You can also add it to a **category**, which automatically includes it in the corresponding RSS feed. (See [RSS Feed](#rss-feed) section.)
+4. You can also add it to a **category**, which automatically includes it in the corresponding RSS feed. (See [RSS Feed](https://github.com/Ti-Max/fagprove-2025/wiki/RSS-Feed) section.)
 
     ![image](https://github.com/user-attachments/assets/892e8a5d-d79c-42ca-bb0a-9ace05dd4b59)
