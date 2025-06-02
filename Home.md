@@ -20,4 +20,5 @@ To download a new audio file:
 
 3. Once it's done, you'll be able to download the file as an `.mp3`.
 4. You can also add it to a **category**, which automatically includes it in the corresponding RSS feed. (See [RSS Feed](#rss-feed) section.)
-![image](https://github.com/user-attachments/assets/892e8a5d-d79c-42ca-bb0a-9ace05dd4b59)
+
+    ![image](https://github.com/user-attachments/assets/892e8a5d-d79c-42ca-bb0a-9ace05dd4b59)
